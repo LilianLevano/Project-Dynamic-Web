@@ -1,0 +1,16 @@
+# BrusselsExplorer derrière le cloudflared central du serveur.
+# Route du tunnel : http://brusselsexplorer:8080 (type HTTP).
+# Aucun port publié : le cloudflared central rejoint le réseau brusselsexplorer_default.
+name: brusselsexplorer
+
+services:
+  brusselsexplorer:
+    build: .
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

@@ -1,0 +1,11 @@
+# Seul le dossier du site entre dans l'image : .git, IDE, README,
+# documents de travail (xlsx, docx, pdf) restent dehors.
+*
+!brussels-explorer/
+
+# Captures d'écran du README : pas une partie du site.
+brussels-explorer/images/screenshots_readme/
+
+**/.DS_Store
+**/Thumbs.db
+**/desktop.ini
